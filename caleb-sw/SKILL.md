@@ -1,6 +1,6 @@
 ---
 name: caleb-sw
-description: 按 Caleb 的习惯设计、修改和评审 SolidWorks 机械零件与装配体。用于用户说“画这个件”“接着我的装配改”“看看这里怎么连接”“这个机构会不会卡住”或要求 SLDPRT、SLDASM、样机结构和加工定稿时。尤其适合外骨骼、机器人、关节、支架和穿戴机构，强调标件接口、可装拆、运动避让和简洁受力。单纯渲染、论文检索或 ANSYS 求解不默认启动。
+description: 按 Caleb 的习惯设计、修改和评审 SolidWorks 机械零件与装配体。用于用户说“画这个件”“接着我的装配改”“看看这里怎么连接”“这个机构会不会卡住”或要求 SLDPRT、SLDASM、样机结构和加工定稿时。尤其适合外骨骼、机器人、关节、支架和穿戴机构，强调标件接口、可装拆、运动避让和简洁受力。单纯渲染、论文检索或 ANSYS 求解不默认启动。 Use when asked to design, modify or review SolidWorks mechanical parts or assemblies (SLDPRT or SLDASM), including brackets, joints, robots and wearable mechanisms. Check interfaces, fasteners, load paths, assembly, motion clearance and manufacturability. Do not trigger for rendering, literature search or ANSYS solving alone.
 ---
 
 # Caleb-SW
