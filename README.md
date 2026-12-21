@@ -4,6 +4,12 @@ Caleb-SW is an agent skill for designing, modifying and reviewing SolidWorks par
 
 Caleb-SW 是面向 SolidWorks 机械零件与装配体的技能，适合外骨骼、机器人、关节、支架和穿戴机构。先看原设计与改动范围，再根据用途、受力、装配和运动选择结构。
 
+## v1.1.0
+
+从原点或装配基准组织草图，用构造线、关键驱动尺寸、对称与阵列说明设计意图。成形后单独建立圆角和倒角，方便改值、压缩与复用。试版允许保留部分自由度。
+
+可以说“沉淀本次设计经验到 Caleb-SW”，将纠错和验证经验分类写入本地技能。参见 [原生建模](caleb-sw/references/native.md) 和 [关节走线](caleb-sw/references/cable-routing.md)。
+
 ## Install in Codex / 安装
 
 Download this repository with Code > Download ZIP and extract it. Copy the entire caleb-sw folder (including SKILL.md, agents and references) to `~/.agents/skills/caleb-sw` on macOS/Linux or `%USERPROFILE%\.agents\skills\caleb-sw` on Windows. For a project-only skill, copy it to the project's `.agents/skills/caleb-sw` instead.

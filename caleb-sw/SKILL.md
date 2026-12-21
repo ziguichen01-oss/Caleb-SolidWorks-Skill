@@ -1,6 +1,6 @@
 ---
 name: caleb-sw
-description: 按 Caleb 的习惯设计、修改和评审 SolidWorks 机械零件与装配体。用于用户说“画这个件”“接着我的装配改”“看看这里怎么连接”“这个机构会不会卡住”或要求 SLDPRT、SLDASM、样机结构和加工定稿时。尤其适合外骨骼、机器人、关节、支架和穿戴机构，强调标件接口、可装拆、运动避让和简洁受力。单纯渲染、论文检索或 ANSYS 求解不默认启动。 Use when asked to design, modify or review SolidWorks mechanical parts or assemblies (SLDPRT or SLDASM), including brackets, joints, robots and wearable mechanisms. Check interfaces, fasteners, load paths, assembly, motion clearance and manufacturability. Do not trigger for rendering, literature search or ANSYS solving alone.
+description: 按 Caleb 的习惯设计、修改和评审 SolidWorks 机械零件与装配体。用于用户说“画这个件”“接着我的装配改”“看看这里怎么连接”“这个机构会不会卡住”或要求 SLDPRT、SLDASM、样机结构和加工定稿时。尤其适合外骨骼、机器人、关节、支架和穿戴机构，强调标件接口、可装拆、运动避让和简洁受力。用户要求“沉淀本次设计经验到 Caleb-SW”或将纠错写入技能时，提炼并更新本地设计经验。单纯渲染、论文检索或 ANSYS 求解不默认启动。 Use when asked to design, modify or review SolidWorks mechanical parts or assemblies (SLDPRT or SLDASM), including brackets, joints, robots and wearable mechanisms. Check interfaces, fasteners, load paths, assembly, motion clearance and manufacturability. Do not trigger for rendering, literature search or ANSYS solving alone.
 ---
 
 # Caleb-SW
@@ -22,6 +22,10 @@ description: 按 Caleb 的习惯设计、修改和评审 SolidWorks 机械零件
 | 优化现有样机 | 找出实际问题并做最小范围改动。对比改前改后的接口、受力或运动结果，说明遗留问题。 |
 | 准备加工、采购、明确要求完全定义 | 用可编辑驱动尺寸和几何关系完全定义自制件草图，核实材料与工艺、配合、公差、有效牙深、装拆空间、运动干涉、标件和 BOM。发现未核实的关键尺寸时标明待确认项与影响。 |
 
+## 让草图便于接手修改
+
+默认从原点或与原点关联的功能基准起画，用构造中心线表达轴线和对称面。草图尽量标出可编辑的驱动尺寸，方便接手改尺寸。试版允许欠定义。重复结构按需要用对称、镜像、等距或阵列。草图阶段不做修饰性倒圆角、倒角，成形后用独立圆角、倒角特征。具体建模和改尺寸核验见 [原生建模与核验](references/native.md)。
+
 ## 决定每个特征是否值得保留
 
 1. **从功能面往外画。** 找到载荷进入点、支承点和传力路径，先定轴线、安装面、孔系及运动包络。增加台阶、偏置桥、异形槽、内撑或贴垫前，明确去掉它会出现的具体问题。没有功能依据就简化。优先短而直接的传力路径和容易装夹加工的形状，减重兼顾截面、孔边余量和刀具可达性。
@@ -36,3 +40,15 @@ description: 按 Caleb 的习惯设计、修改和评审 SolidWorks 机械零件
 ## 交付时让用户看懂改动
 
 先给当前可打开的模型或预览。优先用能看清连接与运动的局部视图，必要时补剖视或折叠对比。用简短中文交代原问题、具体改法、装配顺序、验证范围和下一项最值得实测的量。明确哪些是建模假设、哪些是软件读回、哪些已经实测。未执行的检查如实标注。创新点从实际痛点、对应机构和可验证效果中提炼，避免把造型变化写成性能结论或授权承诺。
+
+
+涉及电机出线、压线板或跨关节线束时，查阅 [走线与固定](references/cable-routing.md)。
+
+## 沉淀本次设计经验
+
+用户明确要求写入 Caleb-SW 时执行。仅请求复盘时在对话中总结。此流程本身无需启动 SolidWorks、修改模型或发布到 GitHub。
+
+1. 从本次任务中提取用户纠正、选定方案、装配反馈和验证结果。区分实测、设计决定和待验证推测。省略个人信息、客户标识及本机路径。
+2. 先查同主题记录。按适用条件合并去重，保留有依据的例外。与旧规则冲突时区分工况，关键分歧无法判断时只询问该分歧。无新信息时保持文件不变。
+3. 修改前在技能目录外备份。具体纠错写入 references/cases.md，原生建模操作写入 references/native.md，走线写入 references/cable-routing.md。新主题有独立复用价值时再建专题并在主文件补充读取条件。通用原则才写入主文件。
+4. 每条经验写明适用场景、问题及依据、设计取舍、核验方法和当前验证状态。型号尺寸留在案例里，避免套用到其他项目。写入后回读并核对引用，简述变更、备份位置和待验证项。
