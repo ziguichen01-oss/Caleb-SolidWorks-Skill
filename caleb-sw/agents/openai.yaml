@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caleb-SW"
+  short_description: "按 Caleb 的机械设计习惯建模，先核对接口、装拆和运动，再决定结构与细节"
+  default_prompt: "用 $caleb-sw 优化我指定的 SolidWorks 结构，保留无关部分，先理清受力、装配和运动关系，再完成建模并说明核验范围。"
